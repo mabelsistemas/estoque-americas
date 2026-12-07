@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title> CONTROLE DE KIT INSTITUTO AMÉRICAS </title>
+    <title> CONTROLE DE KIT - INSTITUTO AMÉRICAS </title>
     
     <!-- Firebase SDKs (Versão Compat) -->
     <script src="https://www.gstatic.com/firebasejs/9.17.1/firebase-app-compat.js"></script>
@@ -1958,8 +1958,8 @@
 
             prepararEdicao(cod) {
                 const item = this.dados.materiais[cod];
-                this.isEditing = true;
                 this.nav('ent');
+                this.isEditing = true;
                 document.getElementById('titulo-entrada').innerText = "Editar Kit";
                 document.getElementById('aviso-edicao').classList.remove('hidden');
                 document.getElementById('btn-salvar-ent').innerText = "SALVAR ALTERAÇÕES";
